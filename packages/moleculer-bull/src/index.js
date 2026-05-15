@@ -77,7 +77,7 @@ module.exports = function createService(url, queueOpts) {
 					args.push(handler.name);
 				}
 
-				if (handler.concurrency) {
+				if (handler.concurrency || handler.concurrency === 0 ) { 
 					args.push(handler.concurrency);
 				}
 
